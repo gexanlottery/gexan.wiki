@@ -42,7 +42,7 @@ Substitute it with your own values and without the “<>”s
 
     sudo add-apt-repository ppa:bitcoin/bitcoin -y
 
-    sudo apt-get update && sudo apt-get install libzmq3-dev libboost-all-dev libdb4.8-dev libdb4.8++-dev libminiupnpc-dev libevent-2.0-5 libevent-pthreads-2.0-5 libevent-dev -y && wget https://github.com/Kozisto/test/raw/master/gexan.zip && unzip gexan.zip && chmod +x ./gexan/gexd && chmod +x ./gexan/gex-cli && chmod +x ./gexan/gex-tx
+    sudo apt-get update && sudo apt-get install libzmq3-dev libboost-all-dev libdb4.8-dev libdb4.8++-dev libminiupnpc-dev libevent-2.0-5 libevent-pthreads-2.0-5 libevent-dev -y && wget https://github.com/gexanlottery/gexan/releases/download/1.0.0.0/Gexan.Ubuntu16.04.zip && unzip Gexan.Ubuntu16.04.zip && chmod +x ./gexan/gexd && chmod +x ./gexan/gex-cli && chmod +x ./gexan/gex-tx
 
     mkdir .Gexan && nano ~/.Gexan/Gexan.conf
 
