@@ -72,6 +72,7 @@ masternodeprivkey=Result of Step 1
 
 
 
+
 Make sure to replace rpcuser and rpcpassword with your own.
 
     8. to exit the editor press Ctrl+o, enter and Ctrl+x
