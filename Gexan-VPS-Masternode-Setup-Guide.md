@@ -49,6 +49,7 @@ Substitute it with your own values and without the “<>”s
 
 Make the config look like this:
 
+
 rpcuser=long random username
 
 rpcpassword=longer random password
@@ -66,6 +67,8 @@ maxconnections=256
 masternode=1
 
 masternodeprivkey=Result of Step 1
+
+
 
 
 
